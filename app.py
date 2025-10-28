@@ -29,15 +29,16 @@ try:
             {'title':movie.title, 'rating':movie.rating, 'year':movie.year}
         )
 
-    # with open('movie.json', 'w') as file:
-    #      json.dump(data, file, indent=4)
+    with open('movie.json', 'w') as file:
+         json.dump(data, file, indent=4)
 
-    with open('movie.csv', 'w', newline="") as file:
-        fieldnames = ['title', 'rating', 'year']
-        writer = csv.DictWriter(file,fieldnames=fieldnames)
+    # Save as CSV
+    # with open('movie.csv', 'w', newline="") as file:
+    #     fieldnames = ['title', 'rating', 'year']
+    #     writer = csv.DictWriter(file,fieldnames=fieldnames)
 
-        writer.writeheader()
-        writer.writerows(data)
+    #     writer.writeheader()
+    #     writer.writerows(data)
             
             
 
