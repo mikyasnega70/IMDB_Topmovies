@@ -1,0 +1,13 @@
+IMDB Top 250 Movies
+
+URL: https://www.imdb.com/chart/top
+
+Goal: Extract movie titles, ratings, and years.
+
+Bonus: Follow each movie’s link to scrape details (director, genres, runtime).
+
+Skills practiced:
+
+Navigating multiple layers of pages
+
+Handling inconsistent HTML tags
